@@ -1,3 +1,10 @@
 # List of dependencies
-...
+requests>=2.31.0
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+streamlit>=1.33.0
+
 # (Content of the file) 
